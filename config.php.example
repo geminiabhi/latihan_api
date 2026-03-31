@@ -1,0 +1,15 @@
+<?php
+// =======================
+// DATABASE CONFIG
+// =======================
+define('DB_HOST', 'localhost');
+define('DB_USER', 'root');
+define('DB_PASS', 'password_kamu');
+define('DB_NAME', 'nama_database');
+
+// =======================
+// WHATSAPP API CONFIG
+// =======================
+define('WA_TOKEN', 'ISI_TOKEN_KAMU_DI_SINI');
+define('WA_TARGET', '628xxxxxxxxxx');
+?>
